@@ -24,6 +24,7 @@ def load_model():
     return tf.keras.models.load_model(MODEL_PATH, compile=False)
 
 model = load_model()
+print("FILES IN APP FOLDER:", os.listdir(os.path.dirname(os.path.abspath(__file__))))
 
 # ---------------- DISEASE INFORMATION ----------------
 disease_info = {
