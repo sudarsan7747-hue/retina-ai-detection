@@ -14,7 +14,7 @@ st.set_page_config(
 )
 
 # ---------------- LOAD MODEL ----------------
-MODEL_PATH = "/content/retina_blindness_final.keras"
+MODEL_PATH = "retina_blindness_final.keras"
 
 @st.cache_resource
 def load_model():
